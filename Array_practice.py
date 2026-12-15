@@ -33,11 +33,11 @@
 
 
 #Reverse an array.
-# arr = [1,2,3,4,5,6,7,8]
+arr = [1,2,3,4,5,6,7,8]
 
-# a = arr[::-1]
+a = arr[::-1]
 
-# print(a)
+print(a)
     
         
         
