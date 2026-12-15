@@ -1,5 +1,5 @@
-from numpy import *
-from array import *
+# from numpy import *
+# from array import *
 
 
 #Find maximum and minimum element.
