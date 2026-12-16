@@ -39,9 +39,18 @@
 
 # print(a)
     
-        
-        
-        
+#Check if array is sorted.
+arr = [1,2,3,4,5,6,7,8]
+is_sorted = True
+for i in range(0,len(arr)-1):
+    if(arr[i]>arr[i+1]):
+        is_sorted = False
+        break
+
+if is_sorted ==True:
+    print("Sorted")
+else:
+    print("Not Sorted")
         
         
 
