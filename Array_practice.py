@@ -61,24 +61,6 @@
 # arr.append(a)
 # print(arr)
 
-a=[]
-size = int(input("enter input size:"))
-for i in range(size):
-    arr = int(input("Enter value"))
-    a.append(arr)
-print(a)    
-first = a[0]
-for i in range(len(a)-1):
-    a[i] = a[i+1]
-    
-a[-1] = first
-print(a)
-
-
-
-
-
-#Count frequency of elements.
 # a=[]
 # size = int(input("enter input size:"))
 # for i in range(size):
@@ -86,13 +68,40 @@ print(a)
 #     a.append(arr)
 # print(a)    
 # first = a[0]
-# a.pop(0)
-# a.append(a.)
+# for i in range(len(a)-1):
+#     a[i] = a[i+1]
+    
+# a[-1] = first
 # print(a)
 
 
 
 
+
+#Count frequency of elements.
+
+arr = [1,2,3,4,5,6,5,8]
+
+for i in range(0,len(arr)):
+    count = 0
+    for j in range(0,len(arr)):
+        if arr[i]==arr[j] :
+            count = count+1  
+            
+    print(f"{arr[i]} == {count}")      
+
+
+
+
+arr = [1,2,3,4,5,6,5,8]
+
+for i in range(0,len(arr)):
+    count = 0
+    for j in range(0,len(arr)):
+        if arr[i]==arr[j] :
+            count = count+1  
+            
+    print(f"{arr[i]} == {count}")      
 
 
 
