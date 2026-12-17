@@ -61,18 +61,18 @@
 # arr.append(a)
 # print(arr)
 
-# a=[]
-# size = int(input("enter input size:"))
-# for i in range(size):
-#     arr = int(input("Enter value"))
-#     a.append(arr)
-# print(a)    
-# first = a[0]
-# for i in range(len(a)-1):
-#     a[i] = a[i+1]
+a=[]
+size = int(input("enter input size:"))
+for i in range(size):
+    arr = int(input("Enter value"))
+    a.append(arr)
+print(a)    
+first = a[0]
+for i in range(len(a)-1):
+    a[i] = a[i+1]
     
-# a[-1] = first
-# print(a)
+a[-1] = first
+print(a)
 
 
 
@@ -94,15 +94,15 @@
 
 #Find common elements between two arrays.
 
-arr1 = [6,2,8,4,5]
-arr2 = [5,6,7,4,8]
-common = []
-for i in range(0,len(arr1)):
-    for j in range(0,len(arr2)):
-        if arr1[i]==arr2[j] :
-            common.append(arr1[i])      
+# arr1 = [6,2,8,4,5]
+# arr2 = [5,6,7,4,8]
+# common = []
+# for i in range(0,len(arr1)):
+#     for j in range(0,len(arr2)):
+#         if arr1[i]==arr2[j] :
+#             common.append(arr1[i])      
             
-print(common)      
+# print(common)      
 
 
 
