@@ -4,16 +4,16 @@
 
 #Find maximum and minimum element.
 
-# arr = [23,78,56,45,89,44]
-# great = 0
-# small = arr[0]
-# for i in range(0,len(arr)-1) :
-#     if(great<arr[i+1]):
-#         great = arr[i+1]
-#     if(small>arr[i]):
-#         small = arr[i]
-# print(f"Greater number is:{great}")
-# print(f"smaller number is:{small}")
+arr = [23,78,56,45,89,44]
+great = 0
+small = arr[0]
+for i in range(0,len(arr)-1) :
+    if(great<arr[i+1]):
+        great = arr[i+1]
+    if(small>arr[i]):
+        small = arr[i]
+print(f"Greater number is:{great}")
+print(f"smaller number is:{small}")
 
 
 #Find second largest element.
@@ -94,15 +94,15 @@
 
 #Find common elements between two arrays.
 
-arr1 = [6,2,8,4,5]
-arr2 = [5,6,7,4,8]
-common = []
-for i in range(0,len(arr1)):
-    for j in range(0,len(arr2)):
-        if arr1[i]==arr2[j] :
-            common.append(arr1[i])      
+# arr1 = [6,2,8,4,5]
+# arr2 = [5,6,7,4,8]
+# common = []
+# for i in range(0,len(arr1)):
+#     for j in range(0,len(arr2)):
+#         if arr1[i]==arr2[j] :
+#             common.append(arr1[i])      
             
-print(common)      
+# print(common)      
 
 
 
