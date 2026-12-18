@@ -18,26 +18,26 @@
 
 #Find second largest element.
 
-arr = [54,98,76,22,14,90,5,45]
-greater = 0
-sec_greater = 0
-for i in arr:
-    if(i>greater):
-        sec_greater = greater
-        greater=i
+# arr = [54,98,76,22,14,90,5,45]
+# greater = 0
+# sec_greater = 0
+# for i in arr:
+#     if(i>greater):
+#         sec_greater = greater
+#         greater=i
         
-    elif(i>sec_greater and i!=greater):
-        sec_greater=i
-print(f"Greater number is:{greater}")
-print(f"second Greatest number is:{sec_greater}")
+#     elif(i>sec_greater and i!=greater):
+#         sec_greater=i
+# print(f"Greater number is:{greater}")
+# print(f"second Greatest number is:{sec_greater}")
 
 
 #Reverse an array.
-# arr = [1,2,3,4,5,6,7,8]
+arr = [1,2,3,4,5,6,7,8]
 
-# a = arr[::-1]
+a = arr[::-1]
 
-# print(a)
+print(a)
     
 #Check if array is sorted.
 # arr = [1,2,3,4,5,6,7,8]
