@@ -4,16 +4,16 @@
 
 #Find maximum and minimum element.
 
-# arr = [23,78,56,45,89,44]
-# great = 0
-# small = arr[0]
-# for i in range(0,len(arr)-1) :
-#     if(great<arr[i+1]):
-#         great = arr[i+1]
-#     if(small>arr[i]):
-#         small = arr[i]
-# print(f"Greater number is:{great}")
-# print(f"smaller number is:{small}")
+arr = [23,78,56,45,89,44]
+great = 0
+small = arr[0]
+for i in range(0,len(arr)-1) :
+    if(great<arr[i+1]):
+        great = arr[i+1]
+    if(small>arr[i]):
+        small = arr[i]
+print(f"Greater number is:{great}")
+print(f"smaller number is:{small}")
 
 
 #Find second largest element.
@@ -55,24 +55,24 @@
         
 #Rotate array by one position.
 
-arr = [1,2,3,4,5,6,7,8]
-a = arr[0]
-arr.pop(0)
-arr.append(a)
-print(arr)
+# arr = [1,2,3,4,5,6,7,8]
+# a = arr[0]
+# arr.pop(0)
+# arr.append(a)
+# print(arr)
 
-a=[]
-size = int(input("enter input size:"))
-for i in range(size):
-    arr = int(input("Enter value"))
-    a.append(arr)
-print(a)    
-first = a[0]
-for i in range(len(a)-1):
-    a[i] = a[i+1]
+# a=[]
+# size = int(input("enter input size:"))
+# for i in range(size):
+#     arr = int(input("Enter value"))
+#     a.append(arr)
+# print(a)    
+# first = a[0]
+# for i in range(len(a)-1):
+#     a[i] = a[i+1]
     
-a[-1] = first
-print(a)
+# a[-1] = first
+# print(a)
 
 
 
