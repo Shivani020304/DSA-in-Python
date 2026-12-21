@@ -39,8 +39,8 @@ from numpy import *
 #     print(x,"|",end=" ")
     
     
-# zero = array(10)
-# print(zero)
+zero = array(10)
+print(zero)
 
 # one = array([1,2,3,4,5])
 # print(one)                 # 1-D array
@@ -48,6 +48,6 @@ from numpy import *
 # two = array([[1,2,3],[4,5,6],[7,8,9]])
 # print(two)            # 2-D array
 
-three = array([[[1,2],[3,4]],[[5,6],[7,8]]] )        
-print(three)           # 3-D array
+# three = array([[[1,2],[3,4]],[[5,6],[7,8]]] )        
+# print(three)           # 3-D array
 
