@@ -1,9 +1,9 @@
 # array by Array module
 
 
-from array import *
+# from array import *
 
-arr = array('i',[1,2,3,4,5,6,7,8,9,10])           #i is type code, int =1, u = char
+# arr = array('i',[1,2,3,4,5,6,7,8,9,10])           #i is type code, int =1, u = char
 # print(arr)
 
 # for i in range(0,6):
@@ -20,10 +20,10 @@ arr = array('i',[1,2,3,4,5,6,7,8,9,10])           #i is type code, int =1, u = c
 # for x in arr:
 #     print(x, end=" ")
 
-print()
-arr.insert(2,22)                      #insert(index,value)
-for x in arr:
-    print(x, end=" ")
+# print()
+# arr.insert(2,22)                      #insert(index,value)
+# for x in arr:
+#     print(x, end=" ")
     
 # print()
 # arr.append(100)                      #append(value) last me hi add krta h 
@@ -69,6 +69,6 @@ for x in arr:
 # for x in arr:
 #      print(x, end=" ")
 
-# arr = array('i',[1,2,3,4,5,6,7,8,9,10])  #index find
-# i = arr.index(8)
-# print(i)                   
+arr = [1,2,3,4,5,6,7,8,9,10]  #index find
+i = arr.index(8)
+print(i)                   
