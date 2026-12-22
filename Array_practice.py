@@ -40,39 +40,39 @@
 # print(a)
     
 #Check if array is sorted.
-arr = [1,2,3,4,5,6,7,8]
-is_sorted = True
-for i in range(0,len(arr)-1):
-    if(arr[i]>arr[i+1]):
-        is_sorted = False
-        break
-
-if is_sorted ==True:
-    print("Sorted")
-else:
-    print("Not Sorted")
-        
-        
-#Rotate array by one position.
-
 # arr = [1,2,3,4,5,6,7,8]
-# a = arr[0]
-# arr.pop(0)
-# arr.append(a)
-# print(arr)
+# is_sorted = True
+# for i in range(0,len(arr)-1):
+#     if(arr[i]>arr[i+1]):
+#         is_sorted = False
+#         break
 
-# a=[]
-# size = int(input("enter input size:"))
-# for i in range(size):
-#     arr = int(input("Enter value"))
-#     a.append(arr)
-# print(a)    
-# first = a[0]
-# for i in range(len(a)-1):
-#     a[i] = a[i+1]
+# if is_sorted ==True:
+#     print("Sorted")
+# else:
+#     print("Not Sorted")
+        
+        
+# Rotate array by one position.
+
+arr = [1,2,3,4,5,6,7,8]
+a = arr[0]
+arr.pop(0)
+arr.append(a)
+print(arr)
+
+a=[]
+size = int(input("enter input size:"))
+for i in range(size):
+    arr = int(input("Enter value"))
+    a.append(arr)
+print(a)    
+first = a[0]
+for i in range(len(a)-1):
+    a[i] = a[i+1]
     
-# a[-1] = first
-# print(a)
+a[-1] = first
+print(a)
 
 
 
