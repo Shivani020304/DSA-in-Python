@@ -4,16 +4,16 @@
 
 #Find maximum and minimum element.
 
-# arr = [23,78,56,45,89,44]
-# great = 0
-# small = arr[0]
-# for i in range(0,len(arr)-1) :
-#     if(great<arr[i+1]):
-#         great = arr[i+1]
-#     if(small>arr[i]):
-#         small = arr[i]
-# print(f"Greater number is:{great}")
-# print(f"smaller number is:{small}")
+arr = [23,78,56,45,89,44]
+great = 0
+small = arr[0]
+for i in range(0,len(arr)-1) :
+    if(great<arr[i+1]):
+        great = arr[i+1]
+    if(small>arr[i]):
+        small = arr[i]
+print(f"Greater number is:{great}")
+print(f"smaller number is:{small}")
 
 
 #Find second largest element.
@@ -33,11 +33,11 @@
 
 
 #Reverse an array.
-arr = [1,2,3,4,5,6,7,8]
+# arr = [1,2,3,4,5,6,7,8]
 
-a = arr[::-1]
+# a = arr[::-1]
 
-print(a)
+# print(a)
     
 #Check if array is sorted.
 # arr = [1,2,3,4,5,6,7,8]
