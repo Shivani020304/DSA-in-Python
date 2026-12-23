@@ -80,15 +80,15 @@
 
 #Count frequency of elements.
 
-# arr = [1,2,3,4,5,6,5,8]
+arr = [1,2,3,4,5,6,5,8]
 
-# for i in range(0,len(arr)):
-#     count = 0
-#     for j in range(0,len(arr)):
-#         if arr[i]==arr[j] :
-#             count = count+1  
+for i in range(0,len(arr)):
+    count = 0
+    for j in range(0,len(arr)):
+        if arr[i]==arr[j] :
+            count = count+1  
             
-#     print(f"{arr[i]} == {count}")      
+    print(f"{arr[i]} == {count}")      
 
 
 
