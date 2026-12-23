@@ -33,11 +33,11 @@
 
 
 #Reverse an array.
-# arr = [1,2,3,4,5,6,7,8]
+arr = [1,2,3,4,5,6,7,8]
 
-# a = arr[::-1]
+a = arr[::-1]
 
-# print(a)
+print(a)
     
 #Check if array is sorted.
 # arr = [1,2,3,4,5,6,7,8]
@@ -55,24 +55,24 @@
         
 # Rotate array by one position.
 
-arr = [1,2,3,4,5,6,7,8]
+# arr = [1,2,3,4,5,6,7,8]
 # a = arr[0]
 # arr.pop(0)
 # arr.append(a)
 # print(arr)
 
-a=[]
-size = int(input("enter input size:"))
-for i in range(size):
-    arr = int(input("Enter value"))
-    a.append(arr)
-print(a)    
-first = a[0]
-for i in range(len(a)-1):
-    a[i] = a[i+1]
+# a=[]
+# size = int(input("enter input size:"))
+# for i in range(size):
+#     arr = int(input("Enter value"))
+#     a.append(arr)
+# print(a)    
+# first = a[0]
+# for i in range(len(a)-1):
+#     a[i] = a[i+1]
     
-a[-1] = first
-print(a)
+# a[-1] = first
+# print(a)
 
 
 
