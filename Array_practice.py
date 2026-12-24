@@ -106,15 +106,28 @@
 
 
 #Find pairs whose sum equals K.
-arr = [5,6,2,1,7,4,8,3]
-n = 8
-li=[]
-for i in range(0,len(arr)):
-    for j in range(i+1,len(arr)):
-        if arr[i]+arr[j]==n:
-            li.append([arr[i],arr[j]])
-print(li)
+# arr = [5,6,2,1,7,4,8,3]
+# n = 8
+# li=[]
+# for i in range(0,len(arr)):
+#     for j in range(i+1,len(arr)):
+#         if arr[i]+arr[j]==n:
+#             li.append([arr[i],arr[j]])
+# print(li)
 
+# Move all zeros to the end.
+arr = [3,7,0,6,4,0,9,0,2]
+num=[]
+zero=[]
+for i in arr:
+    if i==0:
+        zero.append(i)
+    else:
+        num.append(i)
+    
+arr1 = num + zero       
+print(arr1)
+        
 
 
 
