@@ -132,20 +132,26 @@
 
 #Find difference between largest and smallest element.
 
-arr = [5,6,2,1,7,4,8,3]
-l = arr[0]
-s = arr[0]
-for i in arr:
-    if i>l:
-        l = i
-    elif i<s:
-        s = i
-print(l)
-print(s)
-print(l-s)
+# arr = [5,6,2,1,7,4,8,3]
+# l = arr[0]
+# s = arr[0]
+# for i in arr:
+#     if i>l:
+#         l = i
+#     elif i<s:
+#         s = i
+# print(l)
+# print(s)
+# print(l-s)
     
         
         
+# Merge two arrays.
+
+arr1 = [5,6,7,8]
+arr2 = [1,2,3,4]
+arr = arr1 + arr2 
+print(arr)
 
 
 
