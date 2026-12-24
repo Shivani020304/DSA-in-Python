@@ -4,16 +4,16 @@
 
 #Find maximum and minimum element.
 
-arr = [23,78,56,45,89,44]
-great = 0
-small = arr[0]
-for i in range(0,len(arr)-1) :
-    if(great<arr[i+1]):
-        great = arr[i+1]
-    if(small>arr[i]):
-        small = arr[i]
-print(f"Greater number is:{great}")
-print(f"smaller number is:{small}")
+# arr = [23,78,56,45,89,44]
+# great = 0
+# small = arr[0]
+# for i in range(0,len(arr)-1) :
+#     if(great<arr[i+1]):
+#         great = arr[i+1]
+#     if(small>arr[i]):
+#         small = arr[i]
+# print(f"Greater number is:{great}")
+# print(f"smaller number is:{small}")
 
 
 #Find second largest element.
@@ -104,6 +104,16 @@ print(f"smaller number is:{small}")
             
 # print(common)      
 
+
+#Find pairs whose sum equals K.
+arr = [5,6,2,1,7,4,8,3]
+n = 8
+li=[]
+for i in range(0,len(arr)):
+    for j in range(i+1,len(arr)):
+        if arr[i]+arr[j]==n:
+            li.append([arr[i],arr[j]])
+print(li)
 
 
 
