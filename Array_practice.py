@@ -148,14 +148,22 @@
         
 # Merge two arrays.
 
-arr1 = [5,6,7,8]
-arr2 = [1,2,3,4]
-arr = arr1 + arr2 
-print(arr)
+# arr1 = [5,6,7,8]
+# arr2 = [1,2,3,4]
+# arr = arr1 + arr2 
+# print(arr)
 
+# Count number of even and odd elements.
 
-
-
+arr = [5,6,2,1,7,4,3]
+even = 0
+odd = 0
+for i in arr:
+    if i%2==0:
+        even+=1
+    else:
+        odd+=1
+print(f"Even:{even} and Odd:{odd}")
 
 
 
