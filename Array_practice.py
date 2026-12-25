@@ -132,17 +132,17 @@
 
 #Find difference between largest and smallest element.
 
-arr = [5,6,2,1,7,4,8,3]
-l = arr[0]
-s = arr[0]
-for i in arr:
-    if i>l:
-        l = i
-    elif i<s:
-        s = i
-print(l)
-print(s)
-print(l-s)
+# arr = [5,6,2,1,7,4,8,3]
+# l = arr[0]
+# s = arr[0]
+# for i in arr:
+#     if i>l:
+#         l = i
+#     elif i<s:
+#         s = i
+# print(l)
+# print(s)
+# print(l-s)
     
         
         
@@ -187,9 +187,14 @@ print(l-s)
 
     
 # Check if all elements are unique.
-# arr = [2, 7, 5, 8, 4]
-# n = arr[0]
-# for i in arr:
+arr = [2, 7, 5, 8, 2, 4]
+for i in range(len(arr)):
+    for j in range(i+1,len(arr)):
+        if arr[i] == arr[j]:
+            print("Not unique !")
+            break
+
+    
     
     
     
