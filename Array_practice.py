@@ -155,35 +155,35 @@
 
 # Count number of even and odd elements.
 
-# arr = [5,6,2,1,7,4,3]
-# even = 0
-# odd = 0
-# for i in arr:
-#     if i%2==0:
-#         even+=1
-#     else:
-#         odd+=1
-# print(f"Even:{even} and Odd:{odd}")
+arr = [5,6,2,1,7,4,3]
+even = 0
+odd = 0
+for i in arr:
+    if i%2==0:
+        even+=1
+    else:
+        odd+=1
+print(f"Even:{even} and Odd:{odd}")
 
 
 # Find element greater than average.
 
-sum = 0
-size = int(input("Enter size: "))
-arr = []
-for i in range(size):
-    arr.append(int(input("Enter value")))
-print(arr)
-for i in range(len(arr)):
-    sum = sum + arr[i]
-print(sum)
-avg = sum /size
-print(avg)
-great =[]
-for i in arr:
-    if i>avg:
-        great.append(i)
-print(great)
+# sum = 0
+# size = int(input("Enter size: "))
+# arr = []
+# for i in range(size):
+#     arr.append(int(input("Enter value")))
+# print(arr)
+# for i in range(len(arr)):
+#     sum = sum + arr[i]
+# print(sum)
+# avg = sum /size
+# print(avg)
+# great =[]
+# for i in arr:
+#     if i>avg:
+#         great.append(i)
+# print(great)
 
     
 # Check if all elements are unique.
