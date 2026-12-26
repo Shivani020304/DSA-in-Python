@@ -168,31 +168,31 @@
 
 # Find element greater than average.
 
-# sum = 0
-# size = int(input("Enter size: "))
-# arr = []
-# for i in range(size):
-#     arr.append(int(input("Enter value")))
-# print(arr)
-# for i in range(len(arr)):
-#     sum = sum + arr[i]
-# print(sum)
-# avg = sum /size
-# print(avg)
-# great =[]
-# for i in arr:
-#     if i>avg:
-#         great.append(i)
-# print(great)
+sum = 0
+size = int(input("Enter size: "))
+arr = []
+for i in range(size):
+    arr.append(int(input("Enter value")))
+print(arr)
+for i in range(len(arr)):
+    sum = sum + arr[i]
+print(sum)
+avg = sum /size
+print(avg)
+great =[]
+for i in arr:
+    if i>avg:
+        great.append(i)
+print(great)
 
     
 # Check if all elements are unique.
-arr = [2, 7, 5, 8, 2, 4]
-for i in range(len(arr)):
-    for j in range(i+1,len(arr)):
-        if arr[i] == arr[j]:
-            print("Not unique !")
-            break
+# arr = [2, 7, 5, 8, 2, 4]
+# for i in range(len(arr)):
+#     for j in range(i+1,len(arr)):
+#         if arr[i] == arr[j]:
+#             print("Not unique !")
+#             break
 
     
     
