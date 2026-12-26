@@ -94,15 +94,15 @@
 
 #Find common elements between two arrays.
 
-# arr1 = [6,2,8,4,5]
-# arr2 = [5,6,7,4,8]
-# common = []
-# for i in range(0,len(arr1)):
-#     for j in range(0,len(arr2)):
-#         if arr1[i]==arr2[j] :
-#             common.append(arr1[i])      
+arr1 = [6,2,8,4,5]
+arr2 = [5,6,7,4,8]
+common = []
+for i in range(0,len(arr1)):
+    for j in range(0,len(arr2)):
+        if arr1[i]==arr2[j] :
+            common.append(arr1[i])      
             
-# print(common)      
+print(common)      
 
 
 #Find pairs whose sum equals K.
@@ -132,17 +132,17 @@
 
 #Find difference between largest and smallest element.
 
-arr = [5,6,2,1,7,4,8,3]
-l = arr[0]
-s = arr[0]
-for i in arr:
-    if i>l:
-        l = i
-    elif i<s:
-        s = i
-print(l)
-print(s)
-print(l-s)
+# arr = [5,6,2,1,7,4,8,3]
+# l = arr[0]
+# s = arr[0]
+# for i in arr:
+#     if i>l:
+#         l = i
+#     elif i<s:
+#         s = i
+# print(l)
+# print(s)
+# print(l-s)
     
         
         
