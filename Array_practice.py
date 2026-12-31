@@ -4,16 +4,16 @@
 
 #Find maximum and minimum element.
 
-# arr = [23,78,56,45,89,44]
-# great = 0
-# small = arr[0]
-# for i in range(0,len(arr)-1) :
-#     if(great<arr[i+1]):
-#         great = arr[i+1]
-#     if(small>arr[i]):
-#         small = arr[i]
-# print(f"Greater number is:{great}")
-# print(f"smaller number is:{small}")
+arr = [23,78,56,45,89,44]
+great = 0
+small = arr[0]
+for i in range(0,len(arr)-1) :
+    if(great<arr[i+1]):
+        great = arr[i+1]
+    if(small>arr[i]):
+        small = arr[i]
+print(f"Greater number is:{great}")
+print(f"smaller number is:{small}")
 
 
 #Find second largest element.
@@ -81,15 +81,15 @@
 
 #Count frequency of elements.
 
-arr = [1,2,3,4,5,6,5,8]
+# arr = [1,2,3,4,5,6,5,8]
 
-for i in range(0,len(arr)):
-    count = 0
-    for j in range(0,len(arr)):
-        if arr[i]==arr[j] :
-            count = count+1  
+# for i in range(0,len(arr)):
+#     count = 0
+#     for j in range(0,len(arr)):
+#         if arr[i]==arr[j] :
+#             count = count+1  
             
-    print(f"{arr[i]} == {count}")      
+#     print(f"{arr[i]} == {count}")      
 
 
 
