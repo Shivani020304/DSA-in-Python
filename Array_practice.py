@@ -4,32 +4,32 @@
 
 #Find maximum and minimum element.
 
-arr = [23,78,56,45,89,44]
-great = 0
-small = arr[0]
-for i in range(0,len(arr)-1) :
-    if(great<arr[i+1]):
-        great = arr[i+1]
-    if(small>arr[i]):
-        small = arr[i]
-print(f"Greater number is:{great}")
-print(f"smaller number is:{small}")
+# arr = [23,78,56,45,89,44]
+# great = 0
+# small = arr[0]
+# for i in range(0,len(arr)-1) :
+#     if(great<arr[i+1]):
+#         great = arr[i+1]
+#     if(small>arr[i]):
+#         small = arr[i]
+# print(f"Greater number is:{great}")
+# print(f"smaller number is:{small}")
 
 
 #Find second largest element.
 
-# arr = [54,98,76,22,14,90,5,45]
-# greater = 0
-# sec_greater = 0
-# for i in arr:
-#     if(i>greater):
-#         sec_greater = greater
-#         greater=i
+arr = [54,98,76,22,14,90,5,45]
+greater = 0
+sec_greater = 0
+for i in arr:
+    if(i>greater):
+        sec_greater = greater
+        greater=i
         
-#     elif(i>sec_greater and i!=greater):
-#         sec_greater=i
-# print(f"Greater number is:{greater}")
-# print(f"second Greatest number is:{sec_greater}")
+    elif(i>sec_greater and i!=greater):
+        sec_greater=i
+print(f"Greater number is:{greater}")
+print(f"second Greatest number is:{sec_greater}")
 
 
 #Reverse an array.
